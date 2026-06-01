@@ -1,0 +1,13 @@
+# Personal secrets — never commit or share
+figma-mcp-tokens.json
+.env
+.env.*
+*.token
+*.secret
+
+# Python / OS
+__pycache__/
+*.py[cod]
+.DS_Store
+.venv/
+venv/
